@@ -1,0 +1,9 @@
+scapy>=2.5.0
+pyric>=0.1.6.3
+flask>=3.0.0
+flask-socketio>=5.3.6
+rich>=13.7.0
+prompt_toolkit>=3.0.43
+requests>=2.31.0
+numpy>=1.26.0
+pandas>=2.2.0

@@ -1,0 +1,17 @@
+{
+  "interface": "wlan0",
+  "monitor_interface": "wlan0mon",
+  "esp32_devices": [],
+  "ollama_endpoint": "http://localhost:11434",
+  "cloud_llm": "claude-3-opus",
+  "governance": {
+    "authorized_ssids": [],
+    "allowed_attacks": [
+      "passive_scan", "handshake_capture", "pmkid", "wps_pin",
+      "evil_twin", "captive_portal", "krack_test", "fragattack",
+      "dragonblood", "owe_bypass", "ft_attack", "mlo_fuzzing"
+    ],
+    "require_legal_accept": true
+  },
+  "mcp_server_port": 9090
+}
